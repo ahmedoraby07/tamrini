@@ -4,8 +4,9 @@
   "description": "تسجيل تمارين الجيم بالوزن والتكرار، رويتنات، ومؤقت راحة. البيانات على جهازك فقط.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": ".",
-  "scope": ".",
+  "id": "/tamrini/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0d0f13",
@@ -19,7 +20,7 @@
     },
     {
       "src": "icon.svg",
-      "sizes": "any",
+      "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any"
     },
