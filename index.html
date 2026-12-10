@@ -73,6 +73,17 @@
 <div class="toast" id="toast"></div>
 <div id="modalRoot"></div>
 
+<!-- تسجيل وضع الأوفلاين: أول زيارة بتحفظ الأبلكيشن، وبعدها بيفتح من غير نت -->
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('sw.js').catch(function(err){
+      console.warn('وضع الأوفلاين مش شغال', err);
+    });
+  });
+}
+</script>
+
 <script src="app.js"></script>
 </body>
 </html>
