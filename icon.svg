@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>تمريني</title>
+  <g fill="#ff7a2f">
+    <rect x="0.0" y="0.0" width="512.0" height="512.0" rx="112.0"/>
+  </g>
+  <g fill="#0d0f13">
+    <rect x="138.2" y="236.8" width="235.5" height="38.4" rx="19.2"/>    
+<rect x="116.5" y="179.2" width="43.5" height="153.6" rx="21.8"/>    
+<rect x="352.0" y="179.2" width="43.5" height="153.6" rx="21.8"/>    
+<rect x="177.3" y="204.8" width="30.7" height="102.4" rx="15.4"/>    
+<rect x="304.0" y="204.8" width="30.7" height="102.4" rx="15.4"/>
+  </g>
+</svg>
